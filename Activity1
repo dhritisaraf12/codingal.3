@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+     <head>
+         <title>Rocket Mission</title>
+        </head>
+        <body>
+
+            <centre>
+                <h1>Welcome to my rocket mission</h1>
+
+                <p>Today, our rocket is getting ready to travel across space.</p>
+
+                <h2>Step1: Meet the Rocket</h2>
+                <img src="https://images.pexels.com/photos/10181124/pexels-photo-10181124.jpeg" alt="A rocket ready to launch" width="400" height="400">
+                <h2>Step2: Our Space Destination</h2>
+                <img src="https://images.pexels.com/photos/30596219/pexels-photo-30596219.jpeg" alt="A colourful planet in space" width="400" height="400">
+            </centre>
+        </body>
+</html>
